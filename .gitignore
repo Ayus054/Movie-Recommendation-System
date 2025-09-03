@@ -1,0 +1,24 @@
+# Backend
+MRS_backend/node_modules/
+MRS_backend/package-lock.json
+MRS_backend/.env
+
+# Frontend
+MRS_frontend/node_modules/
+MRS_frontend/package-lock.json
+MRS_frontend/.env
+MRS_frontend/build/
+MRS_backend/movies.json
+MRS_backend/similarity.json
+
+# Logs
+*.log
+
+# Python (if you use notebooks in project root)
+*.ipynb_checkpoints
+__pycache__/
+*.pyc
+
+# OS files
+.DS_Store
+Thumbs.db
